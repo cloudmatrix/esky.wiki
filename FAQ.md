@@ -14,22 +14,22 @@ The following command will produce an Esky patch of two zip files:
 
 After Esky updates your program the new version won't apply until your program next starts, this is by design as you may have used Esky to update in the background or from a user dialog etc. If you want the new version to apply immediately you will need to explicitly restart your app. First you will need to find the path of your application executable *LINK* then you can invoke it with execv like this:
 
-   def restart_this_app():
-       appexe = appexe_from_executable(sys.executable)
-       os.execv(appexe,[appexe] + sys.argv[1:])
+    def restart_this_app():
+        appexe = appexe_from_executable(sys.executable)
+        os.execv(appexe,[appexe] + sys.argv[1:])
 
 ## How do I find the path of my application executable?
 
 Given the value of sys.executable the following helper will give you the path of the application executable:
 
-   import os, sys
-   from esky.util import appdir_from_executable
+    import os, sys
+    from esky.util import appdir_from_executable
 
-   def appexe_from_executable(exepath):
-       appdir = appdir_from_executable(exepath)
-       exename = os.path.basename(exepath)
-       #  On OSX we might be in a bundle
-       if sys.platform == "darwin":
-           if os.path.isdir(os.path.join(appdir,"Contents","MacOS")):
-               return os.path.join(appdir,"Contents","MacOS",exename)
-       return os.path.join(appdir,exename)
+    def appexe_from_executable(exepath):
+        appdir = appdir_from_executable(exepath)
+        exename = os.path.basename(exepath)
+        #  On OSX we might be in a bundle
+        if sys.platform == "darwin":
+            if os.path.isdir(os.path.join(appdir,"Contents","MacOS")):
+                return os.path.join(appdir,"Contents","MacOS",exename)
+        return os.path.join(appdir,exename)

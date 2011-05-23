@@ -6,7 +6,7 @@ To produce compact patches Esky requires access to the bsdiff binary diff tool. 
 
 ## How can I make patch without using bdist_esky_patch?
 
-The following command will produce an Esky patch of two zip files:
+The following command will produce an Esky patch from two zip files:
 
     python -m esky.patch diff -Z <first zip file> <second zip file> <patch file>
 

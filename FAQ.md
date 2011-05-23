@@ -8,7 +8,7 @@ To produce compact patches Esky requires access to the bsdiff binary diff tool. 
 
 The following command will produce an Esky patch of two zip files:
 
-    python -m esky.patch diff -Z `<first zip file> <second zip file> <patch file>
+    python -m esky.patch diff -Z <first zip file> <second zip file> <patch file>
 
 ## Why does my program run the old version one last time when updating?
 

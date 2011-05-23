@@ -8,7 +8,7 @@ h2. How can I make patch without using bdist_esky_patch?
 
 The following command will produce an Esky patch of two zip files:
 
-    python -m esky.patch diff -Z <first zip file> <second zip file> <patch file>
+    python -m esky.patch diff -Z `<first zip file> <second zip file> <patch file>
 
 h2. Why does my program run the old version one last time when updating?
 

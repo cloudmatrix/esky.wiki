@@ -39,3 +39,26 @@ Given the value of sys.executable the following helper will give you the path of
             if os.path.isdir(os.path.join(appdir,"Contents","MacOS")):
                 return os.path.join(appdir,"Contents","MacOS",exename)
         return os.path.join(appdir,exename)
+
+## How do i include data files in Esky?
+    setup(name="MyApp",
+        data_files=[('', ['MyApp.xib']),
+                    ('files', ['file1', 'file2']),
+                    ('img', glob(r'.\img\*.*'))
+                   ]
+        ...
+
+## Why is Esky not finding frozen versions on my server?
+Check firewall/antivirus are not blocking the port/program.
+
+## Why does esky create 2 executables?
+Esky uses a bootstrapping mechanism that keeps the app safe in the face of failed or partial updates.
+
+The top level executable is the one you should be running, it does all the business of managing what version to run. Once it has decided what to run it will run the correct version.
+
+## How do i hide the console window?
+    from esky.bdist_esky import Executable  
+    executables = [Executable('ham.py', icon='spam.ico', gui_only=True)]
+    setup(name="hellow world",
+        version = '0.1',
+        scripts = executables)

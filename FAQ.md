@@ -64,4 +64,4 @@ The top level executable is the one you should be running, it does all the busin
         scripts = executables)
 
 ## How should my setup file look?
-    For the moment just check the tutorials folder
+For the moment just check the tutorials folder

@@ -3,7 +3,7 @@ updated versions. Instances of Esky then have the following useful methods:
 
 `app = esky.Esky(sys.executable,"http://example-app.com/downloads/")`
 
-app.version:                the current best available version.
+    app.version:                the current best available version.
 
     app.active_version:         the currently-executing version, or None
                                 if the esky isn't for the current app.

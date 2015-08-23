@@ -1,9 +1,9 @@
 **References**
 
-*[[Setup file Options]]
-*[[Using the Esky Class]]
-*[[Patching]]
+* [[Setup file Options]]
+* [[Using the Esky Class]]
+* [[Patching]]
 
 **Development**
 
-*[[Contributing]]
+* [[Contributing]]

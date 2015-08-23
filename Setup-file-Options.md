@@ -21,7 +21,6 @@ setup(
 ```
 
 For py2exe you will still need to do `import py2exe`
-For cxfreeze you can still use the Executable class
 
 ### Hiding the console window and adding icons
 ```python

@@ -5,6 +5,9 @@
 * [[Patching]]
 * [[FAQ]]
 
+**Info**
+* [[What esky does]]
+
 **Development**
 
 * [[Contributing]]

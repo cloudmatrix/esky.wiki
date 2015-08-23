@@ -1,7 +1,7 @@
 The Esky must be given its location on disk, and a url at which to look for
 updated versions. Instances of Esky then have the following useful methods:
 
- > app = esky.Esky(sys.executable,"http://example-app.com/downloads/")
+`app = esky.Esky(sys.executable,"http://example-app.com/downloads/")`
 
 app.version:                the current best available version.
 

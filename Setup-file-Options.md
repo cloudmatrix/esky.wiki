@@ -12,7 +12,7 @@ setup(
 
 Esky is able to detect the freezer you have installed and automatically use that. To explicitly use a freezer:
 
-```
+```python
 setup(
     options = {"bdist_esky": {
                 "freezer_module":"cxfreeze"

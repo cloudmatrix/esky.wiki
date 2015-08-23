@@ -1,9 +1,6 @@
 We have a short piece in our [tutorial](https://github.com/cloudmatrix/esky/tree/master/tutorial) on
 patching, make sure you have read/completed that.
 
-Here are a few questions on patching:
--------------------------------------
-
 ### Why are my patches so big?
 
 To produce compact patches Esky requires access to the bsdiff binary diff tool. If this tool is not installed Esky will silently fallback to a whole file mode that produces substantially larger patches (as much as 100x).

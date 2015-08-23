@@ -1,3 +1,8 @@
+A simple default VersionFinder is provided that hits a specified URL to get
+a list of available versions.  More sophisticated implementations will likely
+be added in the future, and you're encouraged to develop a custom VersionFinder
+subclass to meet your specific needs.
+
 The Esky must be given its location on disk, and a url at which to look for
 updated versions. Instances of Esky then have the following useful methods:
 

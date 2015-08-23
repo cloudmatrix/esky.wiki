@@ -1,5 +1,5 @@
 We have a short piece in our [tutorial](https://github.com/cloudmatrix/esky/tree/master/tutorial) on
-patching, make sure you have read/completed that first.
+patching, make sure you have read/completed that.
 
 Here are a few questions on patching:
 -------------------------------------

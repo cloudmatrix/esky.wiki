@@ -1,7 +1,7 @@
 Please see the [tutorial](https://github.com/cloudmatrix/esky/tree/master/tutorial) for some working examples
 
 In general this should be enough to get you started
-```
+```python
 from esky import bdist_esky
 from distutils.core import setup
 setup(    

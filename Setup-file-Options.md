@@ -1,3 +1,27 @@
+Please see the tutorial for some working examples
+
+In general this should be enough to get you started
+```
+from esky import bdist_esky
+from distutils.core import setup
+setup(    
+    name='somename',
+    'version'=0,1,    
+    scripts=['ascript.py'])
+```
+
+Esky is able to detect the freezer you have installed and automatically use that. To explicitly use a freezer:
+
+```
+setup(
+    options = {"bdist_esky": {
+                "freezer_module":"cxfreeze"
+...
+)
+```
+
+For py2exe you will still need to do `import py2exe`
+For cxfreeze you can still use the Executable class
 
 ### Hiding the console window
     from esky.bdist_esky import Executable  

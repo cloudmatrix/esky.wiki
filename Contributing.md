@@ -27,7 +27,15 @@ Also of note is esky's [network](https://github.com/cloudmatrix/esky/network) wh
 
 * Please create a topic branch for every separate change you make.
 * Make sure your patches are well tested. All specs must pass when run on [Travis CI](https://travis-ci.org/cloudmatrix/esky).
-* To run tests locally run `python -m pytest esky/tests/` (different tests run depending on the freezers you have installed, we have the following pytest marks: bbfreeze, cxfreeze, py2exe, pyapp
+
+#### Testing
+
+To run tests locally run `python -m pytest esky/tests/` (different tests run depending on the freezers you have installed, we have the following pytest marks: bbfreeze, cxfreeze, py2exe, pyapp
+
+To run only certain tests `python -m pytest -m mark_to_run`
+to exclude certain tests `python -m pytest -m "not mar_to_run"`
+
+see [pytest documentation](https://pytest.org/latest/mark.html)
 
 
 

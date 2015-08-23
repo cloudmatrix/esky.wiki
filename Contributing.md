@@ -8,9 +8,7 @@ File an issue
 
 Please check esky's [GitHub issue tracker](https://github.com/cloudmatrix/esky/issues) for known issues.
 
-Feel free to post any bugs or feature requests in our github issues.
-
-please try to follow these simple rules if applicable:
+Please try to follow these simple rules if applicable:
 * Make sure you've read the README, Wiki and tutorial carefully.
 * Provide information about your environment:
  * Freezer being used

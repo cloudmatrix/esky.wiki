@@ -23,6 +23,6 @@ setup(
 ### Including Packages
 ```
 setup(
-    options = { "bdist_esky": {'packages':['tkinter', 'sys']}},
+    options = { "bdist_esky": {'includes':['tkinter', 'sys']}},
     )
 ```

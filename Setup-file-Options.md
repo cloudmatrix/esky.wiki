@@ -1,4 +1,4 @@
-Please see the tutorial for some working examples
+Please see the [tutorial](https://github.com/cloudmatrix/esky/tree/master/tutorial) for some working examples
 
 In general this should be enough to get you started
 ```

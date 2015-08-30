@@ -31,7 +31,7 @@ setup(
     ...)
 ```
 
-### Including data files in Esky?
+### Including data files in Esky
 ```python
 setup(name="MyApp",
     data_files=[('', ['MyApp.xib']),

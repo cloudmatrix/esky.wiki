@@ -1,5 +1,5 @@
 **Info**
-* [[What esky does]]
+* [[How Esky Works]]
 
 **References**
 * [[Setup file Options]]

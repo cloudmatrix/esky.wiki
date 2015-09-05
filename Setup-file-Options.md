@@ -54,3 +54,10 @@ setup(
     options = { "bdist_esky": {'includes':['tkinter', 'sys']}},
     ...)
 ```
+
+### Including Files in the Zip
+```python
+setup(
+    options={"bdist_esky": {"freezer_options": { "zipIncludes": ['afile.txt']}}},
+    ...)
+```

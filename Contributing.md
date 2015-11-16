@@ -30,8 +30,8 @@ Also of note is esky's [network](https://github.com/cloudmatrix/esky/network) wh
 
 To run tests locally run `python -m pytest esky/tests/` (different tests run depending on the freezers you have installed, we have the following pytest marks: bbfreeze, cxfreeze, py2exe, pyapp
 
-To run only certain tests `python -m pytest -m mark_to_run`
-to exclude certain tests `python -m pytest -m "not mar_to_run"`
+To run only certain tests `python -m pytest -m cxfreeze`
+to exclude certain tests `python -m pytest -m "not cxfreeze"`
 
 see [pytest documentation](https://pytest.org/latest/mark.html)
 

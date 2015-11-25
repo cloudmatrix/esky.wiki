@@ -33,6 +33,10 @@ To run tests locally run `python -m pytest esky/tests/` (different tests run dep
 To run only certain tests `python -m pytest -m cxfreeze`
 to exclude certain tests `python -m pytest -m "not cxfreeze"`
 
+to exit after first error `- x`
+to enter python debugger after error `--pdb`
+for more info about which tests are being run `-v`
+
 see [pytest documentation](https://pytest.org/latest/mark.html)
 
 

@@ -2,6 +2,7 @@ When properly installed, the on-disk layout of an app managed by esky looks
 like this::
 
     prog.exe                     - esky bootstrapping executable. This is the file to run.
+                                   It will automatically check for updates, and the hand over the execution
     appdata/                     - container for all the esky magic
       appname-X.Y.platform/      - specific version of the application
         prog.exe                 - executable(s) as produced by freezer module

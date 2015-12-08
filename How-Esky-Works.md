@@ -34,3 +34,6 @@ Where such facilities are provided by the operating system, this process is
 performed within a filesystem transaction. Nevertheless, the esky bootstrapping
 executable is able to detect and recover from a failed update should such an
 unfortunate situation arise.
+
+[![Build status](https://ci.appveyor.com/api/projects/status/93x1uujx54y1krys?svg=true)](https://ci.appveyor.com/project/tim83455/esky-vaa8s)
+

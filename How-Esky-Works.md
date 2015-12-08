@@ -35,5 +35,5 @@ performed within a filesystem transaction. Nevertheless, the esky bootstrapping
 executable is able to detect and recover from a failed update should such an
 unfortunate situation arise.
 
-[![Build status](https://ci.appveyor.com/api/projects/status/93x1uujx54y1krys?svg=true)](https://ci.appveyor.com/project/tim83455/esky-vaa8s)
+[![Build status](https://ci.appveyor.com/api/projects/status/93x1uujx54y1krys?svg=true&pendingText=waiting)](https://ci.appveyor.com/project/tim83455/esky-vaa8s)
 

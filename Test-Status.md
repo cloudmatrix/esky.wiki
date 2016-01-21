@@ -3,14 +3,14 @@ Test Status
 
 The current state of the tests are as follows
 
-### Local Machine
+##### Local Machine
 * No Problems
 
-### Travis
+##### Travis
 * Unable to test on 2.7.9
 * Also no tests for x86 machines
 * Unable to test python3
 
-### Appveyor (windows)
+##### Appveyor (windows)
 * Unable to test python3
 * Unable to test on x64

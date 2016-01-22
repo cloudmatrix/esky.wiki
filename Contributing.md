@@ -39,5 +39,9 @@ to exclude certain tests `python -m pytest -m "not cxfreeze"`
 
 see [pytest documentation](https://pytest.org/latest/mark.html)
 
+#### Constant Integration Testing
+When you make a pull request,
+* travis ci will run our tests on linux and display the results in the pull request
+* appveyor will run our tests on windows, * you will have to check the results manually *
 
 

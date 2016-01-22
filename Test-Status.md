@@ -7,8 +7,7 @@ The current state of the tests are as follows
 * No Problems
 
 ##### Travis
-* Also no tests for x86 machines (travis only has x64 hardware)
-* Unable to test python3
+* No tests for x86 machines (travis only has x64 hardware)
 * Unable to test on majority of 2.7.x point releases.. The following is from 2.7.9
 ```
 from io import open
@@ -16,7 +15,3 @@ from io import open
     import _io
 ImportError: /tmp/tmpKlMLd3/deploy.linux-x86_64/eskytester-0.1.linux-x86_64/_io.so: undefined symbol: _PyLong_AsInt
 ```
-
-##### Appveyor (windows)
-* Unable to test python3
-* Unable to test on x64 (get random erros...)

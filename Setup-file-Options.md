@@ -10,6 +10,9 @@ setup(
     scripts=['ascript.py'])
 ```
 
+After you have a setup file that has the import `from esky import bdist_esky`.
+You can run python setup.py bdist_esky --help and bdist_esky_patch --help
+
 Esky is able to detect the freezer you have installed and automatically use that. To explicitly use a freezer:
 
 ```python

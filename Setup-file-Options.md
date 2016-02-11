@@ -25,7 +25,7 @@ setup(
 
 For py2exe you will still need to do `import py2exe`
 
-### Hiding the console window and adding icons
+#### Hiding the console window and adding icons
 ```python
 from esky.bdist_esky import Executable  
 executables = [Executable('ham.py', icon='spam.ico', gui_only=True)]
@@ -42,14 +42,14 @@ To see all our options: in your setup file make sure you have `from esky import 
 
 Esky lets you pass options through to your underlying freezer. (Most are tested but it could be possible a few don't work, let us no via an issue if you experience this)
 
-### For reference
+#### For reference
 [Cxfreeze Options](http://cx-freeze.readthedocs.org/en/latest/distutils.html)
 [Py2exe Options](http://www.py2exe.org/index.cgi/ListOfOptions)
 [Py2app Options](https://pythonhosted.org/py2app/options.html)
 
 ## Notable Esky Options
 
-### Including data files in Esky
+#### Including data files in Esky
 ```python
 setup(name="MyApp",
     data_files=[('', ['MyApp.xib']),
@@ -59,21 +59,21 @@ setup(name="MyApp",
     ...
     )
 ```
-### Excluding Packages
+#### Excluding Packages
 ```python
 setup(
     options = { "bdist_esky": {'excludes':['tkinter', 'sys']}},
     ...)
 ```
 
-### Including Packages
+#### Including Packages
 ```python
 setup(
     options = { "bdist_esky": {'includes':['tkinter', 'sys']}},
     ...)
 ```
 
-### Compression options for the zip - useful when testing as zipping takes time :(
+#### Compression options for the zip - useful when testing as zipping takes time :(
 ```python
 setup(
     options={"bdist_esky": {"compress": "ZIP"}},

@@ -96,12 +96,10 @@ setup(
 | dont_run_startup_hooks| don't force execution of esky.run_startup_hooks()   |
 | pre_freeze_callback   | func to call just before starting to freeze the app |
 | pre_zip_callback      | func to call just before starting to zip up the app |
-| detached_bootstrap_library| By default Esky appends the library.zip to the      |
-|                       | bootstrap executable when using CX_Freeze, this will|
-|                       | tell esky to not do that, but create a separate     |
-|                       | library.zip instead                                 |
-|                       | in the constants module called BUILD_CONSTANTS in   |
-|                       | form <name>=<value>                                 |
+| detached_bootstrap_library| By default Esky appends the library.zip to the    
+                          bootstrap executable when using CX_Freeze, this will
+                          tell esky to not do that, but create a separate     
+                          library.zip instead                                 |
 | compress (-c)         | Compression options of the Esky, use lower case for |
 |                       | compressed or upper case for uncompressed, currently|
 |                       | only support zip files                              |

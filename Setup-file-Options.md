@@ -35,7 +35,7 @@ setup(
 ```
 
 ## Getting More Info
-To see all our options first in your setup file make sure you have `from esky import bdist_esky`
+To see all our options: in your setup file make sure you have `from esky import bdist_esky`
 
     python setup.py bdist_esky --help
     python setup.py  bdist_esky_patch --help

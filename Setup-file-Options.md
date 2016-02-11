@@ -43,9 +43,11 @@ To see all our options: in your setup file make sure you have `from esky import 
 Esky lets you pass options through to your underlying freezer. (Most are tested but it could be possible a few don't work, let us no via an issue if you experience this)
 
 #### For reference
-    [Cxfreeze Options](http://cx-freeze.readthedocs.org/en/latest/distutils.html)
-    [Py2exe Options](http://www.py2exe.org/index.cgi/ListOfOptions)
-    [Py2app Options](https://pythonhosted.org/py2app/options.html)
+[Cxfreeze Options](http://cx-freeze.readthedocs.org/en/latest/distutils.html)
+
+[Py2exe Options](http://www.py2exe.org/index.cgi/ListOfOptions)
+
+[Py2app Options](https://pythonhosted.org/py2app/options.html)
 
 ## Notable Esky Options
 

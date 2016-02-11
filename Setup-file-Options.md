@@ -86,43 +86,31 @@ setup(
 |-----------------------|-----------------------------------------------------|
 | dist_dir (-d)         | directory to put final built distributions in       |  
 | freezer_module        | module to use for freezing the application          |
-
 | freezer_options       | options to pass to the underlying freezer module    |
-+-----------------------+-----------------------------------------------------+
 | bootstrap_module      | module to use for bootstrapping the application     |
-+-----------------------+-----------------------------------------------------+
 | bootstrap_code        | code to use for bootstrapping the application       |
-+-----------------------+-----------------------------------------------------+
 | compile_bootstrap_exes| whether to compile the bootstrapping exes with pypy |
-+-----------------------+-----------------------------------------------------+
 | bundle-msvcrt         | whether to bundle MSVCRT as private assembly        |
-+-----------------------+-----------------------------------------------------+
 | includes              | list of modules to specifically include             |
-+-----------------------+-----------------------------------------------------+
 | excludes              | list of modules to specifically exclude             |
-+-----------------------+-----------------------------------------------------+
 | dont_run_startup_hooks| don't force execution of esky.run_startup_hooks()   |
-+-----------------------+-----------------------------------------------------+
 | pre_freeze_callback   | func to call just before starting to freeze the app |
-+-----------------------+-----------------------------------------------------+
 | pre_zip_callback      | func to call just before starting to zip up the app |
-+-----------------------+-----------------------------------------------------+
 | detached_bootstrap_library| By default Esky appends the library.zip to the      |
 |                       | bootstrap executable when using CX_Freeze, this will|
 |                       | tell esky to not do that, but create a separate     |
 |                       | library.zip instead                                 |
 |                       | in the constants module called BUILD_CONSTANTS in   |
 |                       | form <name>=<value>                                 |
-+-----------------------+-----------------------------------------------------+
 | compress (-c)         | Compression options of the Esky, use lower case for |
 |                       | compressed or upper case for uncompressed, currently|
 |                       | only support zip files                              |
-+-----------------------+-----------------------------------------------------+
 
 
 ## All Options for bdist_esky_patch command
-+-----------------------+-----------------------------------------------------+
+
+| option name           | description                                         |
+|-----------------------|-----------------------------------------------------|
 | dist_dir (-d)         | directory to put final built distributions in       |  
-+-----------------------+-----------------------------------------------------+
 | from-version          | version against which to produce patch              |
-+-----------------------+-----------------------------------------------------+
+

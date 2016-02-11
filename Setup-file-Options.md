@@ -73,10 +73,10 @@ setup(
     ...)
 ```
 
-### Including Files in the Zip
+### Compression options for the zip - useful when testing as zipping takes time :(
 ```python
 setup(
-    options={"bdist_esky": {"freezer_options": { "zipIncludes": ['afile.txt']}}},
+    options={"bdist_esky": {"compress": "ZIP"}},
     ...)
 ```
 

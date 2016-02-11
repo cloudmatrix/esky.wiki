@@ -82,13 +82,10 @@ setup(
 
 ## All Options for bdist_esky command
 
-+-----------------------+-----------------------------------------------------+
 | option name           | description                                         |
-+=======================+=====================================================+
 | dist_dir (-d)         | directory to put final built distributions in       |  
-+-----------------------+-----------------------------------------------------+
 | freezer_module        | module to use for freezing the application          |
-+-----------------------+-----------------------------------------------------+
+
 | freezer_options       | options to pass to the underlying freezer module    |
 +-----------------------+-----------------------------------------------------+
 | bootstrap_module      | module to use for bootstrapping the application     |

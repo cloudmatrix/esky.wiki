@@ -10,19 +10,12 @@ def restart_this_app():
 
 ## <a name="appexe"></a>How do I find the path of my application executable?
 
-Given the value of sys.executable the following helper will give you the path of the application executable:
+We have some useful helper functions
 
 ```python
-import os, sys
 from esky.util import appdir_from_executable
-def appexe_from_executable(exepath):
-    appdir = appdir_from_executable(exepath)
-    exename = os.path.basename(exepath)
-    #  On OSX we might be in a bundle
-    if sys.platform == "darwin":
-        if os.path.isdir(os.path.join(appdir,"Contents","MacOS")):
-            return os.path.join(appdir,"Contents","MacOS",exename)
-    return os.path.join(appdir,exename)
+from esky.util import appexe_from_executable
+
 ```
 
 ## Why is Esky not finding frozen versions on my server?

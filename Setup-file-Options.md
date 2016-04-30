@@ -40,7 +40,7 @@ To see all our options: in your setup file make sure you have `from esky import 
     python setup.py bdist_esky --help
     python setup.py  bdist_esky_patch --help
 
-Esky lets you pass options through to your underlying freezer. (Most are tested but it could be possible a few don't work, let us no via an issue if you experience this)
+Esky lets you pass options through to your underlying freezer. (Most are tested but it could be possible a few don't work, let us know via an issue if you experience this)
 
 #### For reference
 - [Cxfreeze Options](http://cx-freeze.readthedocs.org/en/latest/distutils.html)

@@ -9,7 +9,7 @@ from esky import bdist_esky
 from distutils.core import setup
 setup(    
     name='somename',
-    'version'=0,1,    
+    version='0.1',    
     scripts=['ascript.py'])
 ```
 
